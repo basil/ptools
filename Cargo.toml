@@ -22,7 +22,7 @@ lexopt = "0.3"
 libc = "0.2"
 nix = { version = "0.31", features = ["event", "feature", "fs", "ioctl", "process", "resource", "sched", "signal", "socket", "time", "user"] }
 rustc-demangle = "0.1"
-zstd = { version = "0.13", default-features = false }
+zstd = { version = "0.14", default-features = false }
 
 [dev-dependencies]
 snapbox = { version = "1.0", features = ["examples"] }
